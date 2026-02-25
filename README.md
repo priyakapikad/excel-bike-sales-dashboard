@@ -74,7 +74,7 @@ The dashboard was built using Pivot Tables, slicers, and calculated metrics to e
 
 <p align="center">
 
-&nbsp; <img src="screenshots/dashboard\_overview.png" width="600">
+&nbsp; <img src="screenshots/dashboard_overview.png" width="600">
 
 </p>
 
@@ -88,7 +88,7 @@ The dashboard was built using Pivot Tables, slicers, and calculated metrics to e
 
 <p align="center">
 
-&nbsp; <img src="screenshots/income\_analysis.png" width="600">
+&nbsp; <img src="screenshots/income_analysis.png" width="600">
 
 </p>
 
@@ -108,7 +108,7 @@ Higher income segments show increased likelihood of purchase, with noticeable di
 
 <p align="center">
 
-&nbsp; <img src="screenshots/age\_analysis.png" width="600">
+&nbsp; <img src="screenshots/age_analysis.png" width="600">
 
 </p>
 
@@ -128,13 +128,13 @@ Middle-aged customers demonstrate stronger purchasing behavior compared to older
 
 <p align="center">
 
-&nbsp; <img src="screenshots/commute\_analysis.png" width="600">
+&nbsp; <img src="screenshots/commute_analysis.png" width="600">
 
 </p>
 
 
 
-\*\*Insight:\*\*  
+Insight:
 
 Customers with shorter commute distances showed higher purchase frequency, indicating lifestyle-driven demand patterns.
 
@@ -148,7 +148,7 @@ Customers with shorter commute distances showed higher purchase frequency, indic
 
 <p align="center">
 
-&nbsp; <img src="screenshots/filter\_interaction\_example.png" width="600">
+&nbsp; <img src="screenshots/filter_interaction\_example.png" width="600">
 
 </p>
 
@@ -189,4 +189,5 @@ Designed an interactive Excel dashboard that transforms raw customer data into a
 
 
 This project demonstrates practical business analysis skills using Excel as a data analytics tool.
+
 
