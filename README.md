@@ -148,7 +148,7 @@ Customers with shorter commute distances showed higher purchase frequency, indic
 
 <p align="center">
 
-&nbsp; <img src="screenshots/filter_interaction\_example.png" width="600">
+&nbsp; <img src="screenshots/filter_interaction_example.png" width="600">
 
 </p>
 
@@ -189,5 +189,6 @@ Designed an interactive Excel dashboard that transforms raw customer data into a
 
 
 This project demonstrates practical business analysis skills using Excel as a data analytics tool.
+
 
 
